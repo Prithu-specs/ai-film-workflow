@@ -1,11 +1,67 @@
 ---
 name: ai-film-workflow
-description: Plan, generate, review, and hand over AI film productions with controlled assets, scene packets, continuity records, and short video clips. Use for new films or when stabilizing an existing AI-video workflow.
+description: Default Filmcraft workflow for planning, generating, reviewing, and handing over AI film productions. For narrative projects, begin with character-led storytelling and editorial direction, then build controlled assets, scene packets, continuity records, and short video clips.
 ---
 
 # AI Film Workflow
 
-Use this workflow to turn a story concept into a repeatable AI-film production system. Adapt the details to the user's film; do not assume any past project's characters, tools, world rules, models, or duration settings.
+Use this workflow by default to turn a story concept into a repeatable AI-film production system. Adapt the details to the user's film; do not assume any past project's characters, tools, world rules, models, or duration settings.
+
+## Default narrative layer
+
+For every narrative film, short film, screenplay, storyboard, or scene-based video project, use the narrative process below before building the production brief. It is the default story, direction, art, lighting, sound, and editorial layer for Filmcraft projects. Preserve the user's original moral, mythology, and premise unless they request a reinterpretation. Skip this layer only for a non-narrative deliverable such as a product demonstration, a factual explainer, a music visualizer, or a user-requested format with no characters.
+
+### Build people before plot
+
+For every principal character, establish:
+
+- who they were before the film, their work or daily practice, and one private pressure;
+- what they want in the immediate scene, what they will not say directly, and what they stand to lose;
+- a visible behavior, relationship, object, or spatial habit that makes them legible without explanatory dialogue; and
+- a choice that changes another character's options.
+
+Write dialogue with an objective: seek information, protect status, test trust, avoid pain, make or refuse an offer, or change terms. Replace biography speeches with behavior, precise questions, interrupted actions, and consequences. Do not reduce a character to a moral lesson, helper, victim, or villain.
+
+### Expand without padding
+
+Add pressure and relationship, not repeated plot. Open with a principal character doing their work well; introduce the second with an active reason to enter that world; let another character expose a competing value through a credible offer or action; reveal history only when it changes the present choice; show a visible temptation, choice, and immediate cost; end with a changed relationship or practice, not an unearned rescue.
+
+For an 8–10 minute short, use 8–10 distinct beats. Each adds new information, pressure, reversal, or consequence. Keep one core dilemma; do not add subplots simply to extend runtime.
+
+### Make each scene a unified cinematic decision
+
+For every scene, make these linked decisions:
+
+| Role | Required decision |
+| --- | --- |
+| Writer | Character objective, subtext, turn, and consequence. |
+| Director | Blocking, visible action carrying the beat, and reaction to withhold. |
+| Art director | Objects, clothing, location condition, and biographical visual details. |
+| Lighting | Motivated source, emotional contrast, time-of-day state, and readable shadows. |
+| Sound and music | Dialogue priority, room tone, foley, silence, and the exact music entrance or absence. |
+| Editor | Beginning state, cut point, needed reaction, transition handoff, and the information inherited by the next scene. |
+
+A character's choice should alter blocking, prop ownership, sound, or the next cut. If it changes none of these, strengthen the dramatic action.
+
+### Voice localization and accent continuity
+
+Before selecting voices or generating dialogue/voiceover, read the script and canon to identify the country and region portrayed on screen, then identify the intended language and audience market. Base the voice accent on the story world and approved audience direction, not the production company's location, tool defaults, or the music style. If the story location or market is unclear and would change the accent choice, ask the producer before voice generation.
+
+For English dialogue, use the English variety that fits the story and audience: for example, an Indian setting intended for English-speaking viewers can use Indian English accents; a US-market story can use US English accents. Keep narration, principal and supporting characters, pickups, and later scene batches consistent in that chosen variety. Make a deliberate character-specific accent exception only when the script or approved canon calls for it, and record that exception. Do not let voices drift between Indian and US English across scenes or batches.
+
+Choose music independently from the dialogue accent. A film set in India may use Western, Indian, or another musical style when supported by the approved music brief; a Western score does not change the required voice accent.
+
+### Edit as a second writing pass
+
+Protect the character turn: select the performance where an objective is visible, enter once the objective is active, and leave after a choice changes a relationship. Cut on a decision, completed action, changed look, or purposeful sound bridge, never simply to add pace.
+
+- Build an assembly with completed actions and room tone before score or transitions.
+- Give each principal character reaction space when their choice changes the scene.
+- Use silence after consequential disclosure or refusal; do not use music to label a character as good, bad, or redeemed.
+- Track prop ownership, hand placement, wardrobe state, screen direction, eye line, lighting, dialogue joins, and lip sync across cuts.
+- Before picture lock, confirm a first-time viewer can identify every character's want, the central choice, its cost, and the changed ending without narration.
+
+Create an edit handoff with beat timing, cut-in and cut-out instructions, sound intention, final-frame handoff, captions, and a continuity checklist.
 
 ## Start with the project brief
 
@@ -45,6 +101,13 @@ Read [the reusable checklist](references/workflow-checklists.md) when creating a
 Use a fixed continuity block for the immutable visual facts. Add a variable shot block for the specific action, camera, lighting, sound, and final-frame handoff. Attach the approved image or previous clip's final frame for any uniquely shaped character, hero object, landmark, or mechanism. State known failure modes as precise negative constraints.
 
 Keep one physical action per generated clip. Use short, controlled clips—typically three to five seconds—as the default building block, adjusting only when the story and the selected model justify a different length.
+
+
+### Reference-board and spatial-continuity check
+
+Inspect each approved reference at full size before attaching it. Identify whether it is a single scene view or a contact sheet, multi-view board, map, inset, or collage. Do not attach a multi-view board as a shot reference. Select the exact approved view or make a deterministic pixel crop; never ask image generation to recreate an “exact” crop or location plate. If an inset or overlay blocks required geography, use an unobscured approved view or pause for direction rather than inventing the hidden area.
+
+List the shot’s fixed spatial anchors and relative positions (such as canopy, buffet/table, hedge, building, gate, and character working position) in the continuity block. Keep those anchors and scale unchanged across the sequence. Before submission, verify the attached reference is the intended single view and the prompt locks its layout. After rendering, compare the actual output to the source and checklist; shifted, missing, duplicated, or invented anchors fail review.
 
 ## Protect continuity and credits
 
