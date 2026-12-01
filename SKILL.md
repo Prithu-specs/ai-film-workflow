@@ -110,6 +110,21 @@ Before each video generation, read the active script beat and select only its ap
 
 Immediately before submission, verify scene/beat, selected references and audio files, count, filenames, model, resolution, aspect ratio, duration, and displayed cost. After upload or generation, inspect the resulting folder/job state and update the manifest and ledger with observable evidence. Do not report completion until that verification is done.
 
+## Paid-generation preflight hard stop
+
+For this user's LIONKEY film, place this exact bold project-safety line at the very beginning and very end of every image/video prompt:
+**Family-friendly stylised 3D animated feature still for viewers of every age. NO NUDITY OR SEXUAL CONTENT. NO HUMANS. This is an animated movie.**
+
+[approved scene prompt and timed action go here]
+
+**Family-friendly stylised 3D animated feature still for viewers of every age. NO NUDITY OR SEXUAL CONTENT. NO HUMANS. This is an animated movie.**
+
+Repeat the line verbatim at both boundaries. This describes intended content; it does not bypass or guarantee acceptance by a provider's moderation system. The “NO HUMANS” constraint is specific to this film unless another project's producer requests it.
+
+Immediately before a paid job, inspect the actual composer and record the exact approved visual-reference IDs and required dialogue/music/SFX filenames selected for that job, with beat timecodes. Project-folder presence or upload completion is not attachment proof. If exact dialogue lip sync is required, the approved dialogue recording must be attached to a provider input that supports it; prompt text and a generic Sound On control are not equivalent. If the selected route cannot accept the dialogue source, stop before spending and present an approved separate sync/edit path.
+
+Read the prompt back from the composer, including both safety lines. Verify scene/beat, attachments, model/mode, resolution, aspect ratio, duration, output count, displayed cost, and authorized attempts. Missing or ambiguous evidence blocks submission. After dispatch, verify job ID/status. On moderation rejection, record the exact provider state and refund status; do not rephrase to evade the filter, auto-retry, or spend again without fresh approval.
+
 ## Prompt with fixed and variable blocks
 
 Use a fixed continuity block for the immutable visual facts. Add a variable shot block for the specific action, camera, lighting, sound, and final-frame handoff. Attach the approved image or previous clip's final frame for any uniquely shaped character, hero object, landmark, or mechanism. State known failure modes as precise negative constraints.
