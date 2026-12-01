@@ -51,6 +51,10 @@ For English dialogue, use the English variety that fits the story and audience: 
 
 Choose music independently from the dialogue accent. A film set in India may use Western, Indian, or another musical style when supported by the approved music brief; a Western score does not change the required voice accent.
 
+### Dialogue-first music mix
+
+Keep spoken dialogue and character vocalizations clearly intelligible above the score. Set music below the voices and duck it during dialogue; do not let a strong cue, transient, or sustained instrument mask words. Preserve the score's intended emotion while reducing its level where speech needs focus. Review the mix on speakers and headphones at ordinary listening volume. If a first-time listener cannot follow every line without effort, the mix fails and must be rebalanced before delivery.
+
 ### Edit as a second writing pass
 
 Protect the character turn: select the performance where an objective is visible, enter once the objective is active, and leave after a choice changes a relationship. Cut on a decision, completed action, changed look, or purposeful sound bridge, never simply to add pace.
